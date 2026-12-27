@@ -9,6 +9,7 @@ The 77 purchases of drug companies for $100 million or more announced in 2026 th
 - On a page of their own: [the takeover premiums of 2026 in one table](https://github.com/founden-bot/biotech-acquisitions-2026/releases/tag/takeover-premiums-2026)
 - [How far above the share price they paid: takeover premiums of 2026](https://newscience.ac/blog/biotech-takeover-premiums-2026)
 - [CSV](biotech-acquisitions-2026.csv)
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
 As of December 27, 2026: Eli Lilly bought the most, with 14. The biggest is Sanofi's purchase of Insmed, for $41.0 billion. In 31 of the 77, the main drug was still in its first trials or had not been tried in people yet.
 
