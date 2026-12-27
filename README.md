@@ -4,10 +4,9 @@ The 77 purchases of drug companies for $100 million or more announced in 2026 th
 
 - [Search it by company, drug, disease, buyer or stage](https://newscience.ac/biotech-acquisitions-2026), with the announcement's own sentence beside each price
 - [Who is looking for a partner or a buyer now](https://newscience.ac/biotechs-seeking-partners)
-- [The reverse mergers of 2026](https://github.com/founden-bot/biotechs-seeking-partners/releases/tag/reverse-mergers-2026): private companies that joined a listed one, with the share the old shareholders keep and the new money
-- [Biotechs exploring strategic alternatives](https://github.com/founden-bot/biotechs-seeking-partners/releases/tag/strategic-alternatives): who says now that it weighs a sale or a merger
 - [Which of the buyers speak at the J.P. Morgan Healthcare Conference in January 2027, and when](https://newscience.ac/jpm-healthcare-conference-2027)
 - [What buyers paid, and how early they bought](https://newscience.ac/blog/what-buyers-paid-for-biotechs-2026)
+- [How far above the share price they paid: takeover premiums of 2026](https://newscience.ac/blog/biotech-takeover-premiums-2026)
 - [CSV](biotech-acquisitions-2026.csv)
 
 As of December 27, 2026: Eli Lilly bought the most, with 14. The biggest is Sanofi's purchase of Insmed, for $41.0 billion. In 31 of the 77, the main drug was still in its first trials or had not been tried in people yet.
@@ -59,10 +58,10 @@ As of December 27, 2026: Eli Lilly bought the most, with 14. The biggest is Sano
 | [2026-05-26](https://www.biospace.com/press-releases/limmatech-biologics-to-be-acquired-by-lilly-for-next-generation-vaccines-against-common-bacterial-infections) | [LimmaTech Biologics](https://newscience.ac/biotech-acquisitions-2026#limmatech-biologics) | Eli Lilly | Up to $780 million | LTB-SA7, a vaccine against Staphylococcus aureus | Phase 1 |
 | [2026-05-26](https://www.biospace.com/press-releases/curevo-to-be-acquired-by-lilly-to-advance-next-generation-shingles-prevention) | [Curevo](https://newscience.ac/biotech-acquisitions-2026#curevo) | Eli Lilly | Up to $1.5 billion | Amezosvatein, a shingles vaccine | Ready for Phase 3 |
 | [2026-05-21](https://www.biospace.com/press-releases/engage-bio-acquired-by-lilly-to-accelerate-development-of-non-viral-genetic-medicines) | [Engage Bio](https://newscience.ac/biotech-acquisitions-2026#engage-bio) | Eli Lilly | Up to $202 million | A way to deliver genes without a virus | Not yet in people |
+| [2026-05-13](https://www.sec.gov/Archives/edgar/data/1808665/000110465926059856/tm2611405d26_ex99-1.htm) | [Assertio](https://newscience.ac/biotech-acquisitions-2026#assertio) | Zydus | $166.4 million | Rolvedon, a medicine already sold in the US | On the market |
 | [2026-05-07](https://www.biospace.com/press-releases/angelini-pharma-to-acquire-catalyst-pharmaceuticals-for-4-1-billion-usd-3-5-billion-euros-entering-the-u-s-market-and-consolidating-its-leadership-in-brain-health-and-rare-disease) | [Catalyst Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#catalyst-pharmaceuticals) | Angelini Pharma | $4.1 billion | Firdapse and other drugs for rare nerve and muscle diseases | On the market |
 | [2026-05-06](https://www.biospace.com/press-releases/bayer-to-acquire-perfuse-therapeutics-to-complement-ophthalmology-pipeline) | [Perfuse Therapeutics](https://newscience.ac/biotech-acquisitions-2026#perfuse-therapeutics) | Bayer | $300 million | PER-001, for glaucoma and diabetic eye disease | Phase 2 |
 | [2026-05-04](https://www.biospace.com/press-releases/ucb-to-acquire-candid-therapeutics-building-upon-its-existing-immunology-pipeline-with-novel-t-cell-engagers) | [Candid Therapeutics](https://newscience.ac/biotech-acquisitions-2026#candid-therapeutics) | UCB | $2 billion | Cizutamig, an antibody for autoimmune diseases | Phase 1 |
-| [2026-05-04](https://www.biospace.com/press-releases/assertio-announces-amended-and-restated-merger-agreement-with-garda-therapeutics) | [Assertio](https://newscience.ac/biotech-acquisitions-2026#assertio) | Garda Therapeutics (Zydus) | $153.2 million | Rolvedon, a medicine already sold in the US | On the market |
 | [2026-05-01](https://www.sec.gov/Archives/edgar/data/0001434868/000110465926053482/tm2613340d1_ex99-1.htm) | [Esperion](https://newscience.ac/biotech-acquisitions-2026#esperion) | ARCHIMED | Up to $1.1 billion | Nexletol and Nexlizet, pills that lower LDL cholesterol | On the market |
 | [2026-04-29](https://www.biospace.com/press-releases/chiesi-group-to-acquire-kalvista-pharmaceuticals-expanding-its-global-rare-disease-portfolio) | [KalVista Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#kalvista-pharmaceuticals) | Chiesi | $1.9 billion | Ekterly, a pill for attacks of hereditary angioedema | On the market |
 | [2026-04-29](https://www.biospace.com/press-releases/teva-to-acquire-emalex-biosciences-adding-nda-ready-first-in-class-therapy-to-neuroscience-pipeline-and-accelerating-tevas-pivot-to-growth-strategy) | [Emalex Biosciences](https://newscience.ac/biotech-acquisitions-2026#emalex-biosciences) | Teva | $700 million | Ecopipam, for Tourette syndrome in children | Phase 3 succeeded |
@@ -92,10 +91,43 @@ As of December 27, 2026: Eli Lilly bought the most, with 14. The biggest is Sano
 | [2026-01-07](https://www.biospace.com/press-releases/lilly-to-acquire-ventyx-biosciences-to-advance-oral-therapies-targeting-inflammatory-mediated-diseases) | [Ventyx Biosciences](https://newscience.ac/biotech-acquisitions-2026#ventyx-biosciences) | Eli Lilly | $1.2 billion | VTX3232 and other pills against inflammation, tested in bowel disease and Parkinson's | Phase 2 |
 | [2026-01-06](https://www.biospace.com/press-releases/dark-blue-therapeutics-acquired-by-amgen-for-up-to-840-million) | [Dark Blue Therapeutics](https://newscience.ac/biotech-acquisitions-2026#dark-blue-therapeutics) | Amgen | Up to $840 million | DBT 3757, for acute leukemia | Not yet in people |
 
+## Takeover premiums: how far above the share price they paid
+
+25 of the companies had traded shares. In the middle case the buyer paid **46%** above the last share price before the market knew. In 7 the news came out first: there the middle premium was 48% before the news and 3% on the last day before the announcement. [What stands behind this](https://newscience.ac/blog/biotech-takeover-premiums-2026).
+
+| Bought | Buyer | Paid above the share price | Share price of | On the last day before the announcement |
+|---|---|---|---|---|
+| [Apellis Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#apellis-pharmaceuticals) | Biogen | 140% | 2026-03-30 | 140% |
+| [Silence Therapeutics](https://newscience.ac/biotech-acquisitions-2026#silence-therapeutics) | Merck KGaA | 130% | 2026-10-16 | 130% |
+| [Organon](https://newscience.ac/biotech-acquisitions-2026#organon) | Sun Pharma | 103% | 2026-04-09 | 24% |
+| [Crinetics Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#crinetics-pharmaceuticals) | Vertex Pharmaceuticals | 101% | 2026-07-02 | 101% |
+| [Arcellx](https://newscience.ac/biotech-acquisitions-2026#arcellx) | Gilead Sciences | 79% | 2026-02-20 | 79% |
+| [Ventyx Biosciences](https://newscience.ac/biotech-acquisitions-2026#ventyx-biosciences) | Eli Lilly | 79% | 2026-01-05 | 2% |
+| [Assertio](https://newscience.ac/biotech-acquisitions-2026#assertio) | Zydus | 76% | 2026-03-20 | 4% |
+| [Day One Biopharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#day-one-biopharmaceuticals) | Servier | 68% | 2026-03-05 | 68% |
+| [RAPT Therapeutics](https://newscience.ac/biotech-acquisitions-2026#rapt-therapeutics) | GSK | 65% | 2026-01-16 | 65% |
+| [Esperion](https://newscience.ac/biotech-acquisitions-2026#esperion) | ARCHIMED | 58% | 2026-04-30 | 58% |
+| [Apogee Therapeutics](https://newscience.ac/biotech-acquisitions-2026#apogee-therapeutics) | AbbVie | 49% | 2026-06-18 | 49% |
+| [Rhythm Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#rhythm-pharmaceuticals) | AstraZeneca | 48% | 2026-11-03 | 0% |
+| [Insmed](https://newscience.ac/biotech-acquisitions-2026#insmed) | Sanofi | 46% | 2026-11-18 | 17% |
+| [Pacira BioSciences](https://newscience.ac/biotech-acquisitions-2026#pacira-biosciences) | Viatris | 45% | 2026-10-07 | 45% |
+| [Forte Biosciences](https://newscience.ac/biotech-acquisitions-2026#forte-biosciences) | argenx | 41% | 2026-07-24 | 41% |
+| [Nuvalent](https://newscience.ac/biotech-acquisitions-2026#nuvalent) | GSK | 40% | 2026-06-08 | 40% |
+| [KalVista Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#kalvista-pharmaceuticals) | Chiesi | 40% | 2026-04-28 | 40% |
+| [Centessa Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#centessa-pharmaceuticals) | Eli Lilly | 38% | 2026-03-30 | 38% |
+| [Soleno Therapeutics](https://newscience.ac/biotech-acquisitions-2026#soleno-therapeutics) | Neurocrine Biosciences | 34% | 2026-04-02 | 34% |
+| [AtaiBeckley](https://newscience.ac/biotech-acquisitions-2026#ataibeckley) | Eli Lilly | 26% | 2026-07-15 | 26% |
+| [Catalyst Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#catalyst-pharmaceuticals) | Angelini Pharma | 21% | 2026-04-22 | 3% |
+| [Egetis Therapeutics](https://newscience.ac/biotech-acquisitions-2026#egetis-therapeutics) | ANI Pharmaceuticals | 13% | 2026-11-04 | 13% |
+| [Lantheus](https://newscience.ac/biotech-acquisitions-2026#lantheus) | Curium | 9% | 2026-05-21 | 3% |
+| [Terns Pharmaceuticals](https://newscience.ac/biotech-acquisitions-2026#terns-pharmaceuticals) | Merck & Co. | 6% | 2026-03-24 | 6% |
+| [Theravance Biopharma](https://newscience.ac/biotech-acquisitions-2026#theravance-biopharma) | Zymeworks | -4% | 2026-06-26 | -4% |
+
 ## What the words mean
 
 - **Price** is what is paid when the purchase completes. "Up to" stands where the announcement gives only the total with later payments, which depend on trial results, approvals or sales. The CSV has those payments too.
 - **$100 million or more** counts later payments. Left out are mergers of equals, companies that merge into a listed shell, the purchase of a single drug, companies taken off the stock market by the owner who already controlled them, and purchases without a public price.
+- **Paid above the share price** compares what is paid at once, without later payments, with the last closing price before the announcement, or before the first report of talks or unusual trading where that came first.
 - **completed_by** in the CSV is the day a release or quarterly report said the purchase was completed. Empty means we have seen no such statement.
 - A purchase announced only where we did not look can be missing. If you know one, open an issue.
 
