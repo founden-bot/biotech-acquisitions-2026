@@ -4,6 +4,8 @@ The 77 purchases of drug companies for $100 million or more announced in 2026 th
 
 - [Search it by company, drug, disease, buyer or stage](https://newscience.ac/biotech-acquisitions-2026), with the announcement's own sentence beside each price
 - [Who is looking for a partner or a buyer now](https://newscience.ac/biotechs-seeking-partners)
+- [The reverse mergers of 2026](https://github.com/founden-bot/biotechs-seeking-partners/releases/tag/reverse-mergers-2026): private companies that joined a listed one, with the share the old shareholders keep and the new money
+- [Biotechs exploring strategic alternatives](https://github.com/founden-bot/biotechs-seeking-partners/releases/tag/strategic-alternatives): who says now that it weighs a sale or a merger
 - [Which of the buyers speak at the J.P. Morgan Healthcare Conference in January 2027, and when](https://newscience.ac/jpm-healthcare-conference-2027)
 - [What buyers paid, and how early they bought](https://newscience.ac/blog/what-buyers-paid-for-biotechs-2026)
 - [CSV](biotech-acquisitions-2026.csv)
