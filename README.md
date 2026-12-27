@@ -6,6 +6,7 @@ The 77 purchases of drug companies for $100 million or more announced in 2026 th
 - [Who is looking for a partner or a buyer now](https://newscience.ac/biotechs-seeking-partners)
 - [Which of the buyers speak at the J.P. Morgan Healthcare Conference in January 2027, and when](https://newscience.ac/jpm-healthcare-conference-2027)
 - [What buyers paid, and how early they bought](https://newscience.ac/blog/what-buyers-paid-for-biotechs-2026)
+- On a page of their own: [the takeover premiums of 2026 in one table](https://github.com/founden-bot/biotech-acquisitions-2026/releases/tag/takeover-premiums-2026)
 - [How far above the share price they paid: takeover premiums of 2026](https://newscience.ac/blog/biotech-takeover-premiums-2026)
 - [CSV](biotech-acquisitions-2026.csv)
 
